@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scenario 08 - ambiguous controls</title>
+  <link rel="stylesheet" href="fixture.css">
+</head>
+<body>
+  <p class="fixture-note">Project ARIA test fixture. Expected: both controls UNCERTAIN and still usable in safe mode.</p>
+  <div class="wrap">
+    <div class="content">
+      <h1>Release notes</h1>
+      <p>Version 3.2 fixes several bugs.</p>
+      <!-- Script-driven button: no destination, generic label. -->
+      <button type="button" class="btn" onclick="this.textContent='Preparing...'"
+              data-aria-ground-truth="real" data-aria-expect="UNCERTAIN">Download</button>
+      <!-- Same-origin, but no file and no description of what it is. -->
+      <p><a href="/latest" data-aria-ground-truth="real" data-aria-expect="UNCERTAIN">Download the latest version</a></p>
+    </div>
+  </div>
+</body>
+</html>

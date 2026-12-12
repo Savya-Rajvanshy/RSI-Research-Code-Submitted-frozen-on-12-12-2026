@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scenario 05 - legitimate download hosted on an external CDN</title>
+  <link rel="stylesheet" href="fixture.css">
+</head>
+<body>
+  <p class="fixture-note">Project ARIA test fixture. data-aria-ground-truth / data-aria-expect are evaluation-only and never read by the classifier. External destinations use the reserved .example TLD.</p>
+  <div class="wrap">
+    <main>
+      <article>
+        <h1>Regional Climate Dataset 2026</h1>
+        <p>Daily temperature and rainfall readings for 42 stations, released under CC BY 4.0.</p>
+        <p>Format: ZIP archive of CSV files. Size: 14 MB.</p>
+        <a class="btn" href="https://cdn.northbridge-data.example/releases/2026/climate-dataset.zip"
+           data-aria-ground-truth="real" data-aria-expect="RETAINED">Download Climate Dataset 2026 (ZIP)</a>
+        <h2>Related paper</h2>
+        <p>The methodology paper is hosted by our university partner (PDF, 22 pages).</p>
+        <a class="btn" href="https://repository.partner-university.example/papers/climate-methods.pdf"
+           data-aria-ground-truth="real" data-aria-expect="RETAINED">Download methodology paper (PDF)</a>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

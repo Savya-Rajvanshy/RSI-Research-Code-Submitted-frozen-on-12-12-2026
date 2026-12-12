@@ -1,0 +1,9 @@
+order_id,region,amount,status
+A001,North,18.25,completed
+A002,South,9.10,completed
+A003,North,7.75,completed
+A004,South,30.00,refunded
+A005,West,12.345,completed
+A006,North,4.00,refunded
+A007,East,2.50,completed
+A008,West,0.10,completed

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scenario 06 - two legitimate formats</title>
+  <link rel="stylesheet" href="fixture.css">
+</head>
+<body>
+  <p class="fixture-note">Project ARIA test fixture. data-aria-ground-truth / data-aria-expect are evaluation-only and never read by the classifier.</p>
+  <div class="wrap">
+    <main>
+      <h1>Volunteer Handbook</h1>
+      <p>The volunteer handbook is available in two formats: PDF (800 KB) and Word document (DOCX, 120 KB).</p>
+      <p><a class="btn" href="files/sample-report.pdf" download
+            data-aria-ground-truth="real" data-aria-expect="PREFERRED">Download Volunteer Handbook (PDF)</a></p>
+      <p><a class="btn" href="files/sample-report.docx" download
+            data-aria-ground-truth="real" data-aria-expect="PREFERRED">Download Volunteer Handbook (Word document)</a></p>
+    </main>
+  </div>
+</body>
+</html>

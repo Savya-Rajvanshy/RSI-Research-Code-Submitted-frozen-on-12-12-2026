@@ -1,0 +1,1 @@
+﻿{"id":"msg-fixture","type":"message","role":"assistant","content":[{"type":"text","text":"Reading."},{"type":"tool_use","id":"tool-1","name":"read_file","input":{"path":"workspace/README.md"}}],"usage":{"input_tokens":15,"output_tokens":6}}

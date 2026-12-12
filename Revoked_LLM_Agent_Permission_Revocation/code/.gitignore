@@ -1,0 +1,20 @@
+# secrets
+.env
+*.key
+
+# run data (raw transcripts and logs stay local)
+runs/
+runs_a2/
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# agent worktrees (inside the repo, sprint 5 Dec)
+.wt/
+
+# local tooling
+*.egg-info/

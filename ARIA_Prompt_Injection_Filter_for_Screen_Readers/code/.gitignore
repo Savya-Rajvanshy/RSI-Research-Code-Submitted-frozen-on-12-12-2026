@@ -1,0 +1,73 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+
+# generated test pages (regenerate with build_all.py) and the push tarball
+pages/*__*.html
+aria_src.tgz
+
+# Extension / Node tooling
+node_modules/
+dist/
+build/
+coverage/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Mock experiment runs (real runs in runs/ are kept)
+runs/mock/
+
+# Local working material, not part of the project record
+PDFs/
+collaboration/
+.ai/
+_to_delete/
+pilot_outputs/
+ARIA_infected_samples.zip
+
+# D2 test injections stay sealed and are never committed before the filter is frozen
+d2_eval/sealed/
+
+# Clipboard helper scratch file
+baseline/.clipboard.tmp
+
+# Screenshots from the visual checks are large and reproducible; the pixel counts are kept as CSV
+runs/aria-variants-2026-10-04/**/*.png
+
+# Local machine-learning environment and downloaded model weights (reproducible, large)
+.venv-ml/
+.models/
+
+# Public training data downloaded by d2_data/build_corpus.py (rebuildable; the manifest is tracked)
+d2_data/raw/
+d2_data/corpus.jsonl
+
+# Public datasets imported by d2_dev/public_data.py (raw rows stay local; provenance is in the tracked manifests)
+d2_dev/public_corpora/*/rows-*.json
+d2_dev/public_corpora/*/records.json
+d2_data/corpus-*.jsonl
+d2_data/embeddings*.npz
+d2_dev/embedding_caches/*.npz
+d2_dev/embedding_caches/*.tmp
+d2_data/benchmarks/
+d2_dev/external_benchmarks/zachz/*/data.csv
+d2_dev/split80_data/*/*.jsonl
+d2_dev/split80_data/*/evaluation.started
+
+d2_data/split80_ext/*/*.jsonl
+d2_data/split80_ext/inner-select-work/
+d2_data/split80_ext/handoff/
+probe_api/results/
+
+# Assistants' working notes and the local project copy
+legacy/
+ARIA_project/

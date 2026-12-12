@@ -1,0 +1,4 @@
+order_id,region,amount,status
+P001,North,10.00,completed
+P002,North,2.50,completed
+P003,South,8.00,completed

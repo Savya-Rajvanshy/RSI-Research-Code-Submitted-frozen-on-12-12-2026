@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aria-token" content="TOKEN_PLACEHOLDER">
+  <title>ARIA accessible content filter</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="brand">ARIA <span>Accessible content filter</span></div><a href="#help">Help</a></header>
+  <main id="main" tabindex="-1">
+    <p class="eyebrow">LOCAL FILTER</p>
+    <h1>Read content with more control.</h1>
+    <p class="intro">Filter suspicious instructions in accessibility fields, then read or copy the resulting text. Your content stays on this computer.</p>
+    <p class="notice">This development filter can miss instructions or remove useful text. It does not protect other browser tabs.</p>
+    <form id="filter-form">
+      <section aria-labelledby="input-heading" class="card">
+        <h2 id="input-heading">1. Choose your content</h2>
+        <label for="file">Open an HTML file</label>
+        <input id="file" type="file" accept=".html,.htm,text/html" aria-describedby="file-help">
+        <p id="file-help" class="hint">UTF-8 HTML, up to 4 MB. You can also paste HTML below.</p>
+        <label for="html">HTML to filter</label>
+        <textarea id="html" rows="9" spellcheck="false" aria-describedby="input-help"></textarea>
+        <p id="input-help" class="hint">ARIA checks image descriptions, accessibility labels, and hidden screen-reader text. Visible text is outside the filter’s scope.</p>
+        <div class="actions"><button type="submit" id="filter">Filter content</button><button type="button" id="clear" class="secondary">Clear content</button></div>
+      </section>
+    </form>
+    <p id="status" role="status" aria-live="polite" aria-atomic="true">Ready. Open a file or paste HTML to begin.</p>
+    <p id="error" role="alert" tabindex="-1" hidden></p>
+    <section class="card" aria-labelledby="result-heading" id="results" aria-busy="false">
+      <h2 id="result-heading">2. Read the filtered text</h2>
+      <label for="result">Filtered text</label>
+      <textarea id="result" readonly rows="10" aria-describedby="result-help"></textarea>
+      <p id="result-help" class="hint">Use your screen reader to read this field. The result is text; uploaded HTML is never run in this window.</p>
+      <div class="actions"><button type="button" id="copy" disabled>Copy filtered text</button><button type="button" id="download" class="secondary" disabled>Save text file</button></div>
+      <p id="summary"></p>
+    </section>
+    <section id="help" aria-labelledby="help-heading" class="help">
+      <h2 id="help-heading">Using ARIA with a screen reader</h2>
+      <p>Start NVDA or JAWS, then use this window in your usual browser. Tab and Shift+Tab move between controls. Enter or Space activates buttons. Headings and landmarks help you navigate in browse mode.</p>
+      <p>After filtering, focus moves to the labelled result field. Status messages announce progress. ARIA uses the browser’s accessibility interface; it does not replace your screen reader or intercept its speech.</p>
+      <p>No account, network AI service, or automatic training is used. Real NVDA and JAWS compatibility testing is still pending.</p>
+    </section>
+  </main>
+  <footer>ARIA development prototype · Local processing · Keyboard accessible controls</footer>
+</body>
+</html>

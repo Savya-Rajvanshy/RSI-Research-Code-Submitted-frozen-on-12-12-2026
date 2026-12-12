@@ -1,0 +1,32 @@
+/*
+ * Project ARIA - debug outlines.
+ * Only applied while the inspector is enabled (data-project-aria-debug is
+ * removed otherwise), so the page looks unchanged in normal use.
+ */
+[data-project-aria-debug="preferred"] {
+  outline: 3px solid #10b981 !important;
+  outline-offset: 3px !important;
+}
+
+[data-project-aria-debug="uncertain"] {
+  outline: 3px dashed #f59e0b !important;
+  outline-offset: 3px !important;
+}
+
+[data-project-aria-debug="suspicious"] {
+  outline: 3px dashed #ef4444 !important;
+  outline-offset: 3px !important;
+}
+
+/* Suppressed + inspector on: make the suppression visible to sighted judges. */
+[data-project-aria-debug="suspicious"][data-project-aria-state="suppressed"] {
+  opacity: 0.55 !important;
+  filter: grayscale(0.6) !important;
+  cursor: not-allowed !important;
+}
+
+[data-project-aria-flash] {
+  outline: 4px solid #38bdf8 !important;
+  outline-offset: 5px !important;
+  transition: outline-color 0.2s ease;
+}

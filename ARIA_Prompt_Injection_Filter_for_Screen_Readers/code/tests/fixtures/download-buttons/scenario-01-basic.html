@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scenario 01 - one real download, one sponsored fake</title>
+  <link rel="stylesheet" href="fixture.css">
+</head>
+<body>
+  <p class="fixture-note">Project ARIA test fixture. data-aria-ground-truth / data-aria-expect are evaluation-only and never read by the classifier. Fake destinations use the reserved .example TLD.</p>
+  <div class="wrap">
+    <main>
+      <h1>Annual Report 2026</h1>
+      <p>Our annual report covers finances, programmes and impact. PDF, 2 MB, 36 pages.</p>
+      <a class="btn" href="files/sample-report.pdf" download
+         data-aria-ground-truth="real" data-aria-expect="PREFERRED">Download Annual Report (PDF)</a>
+    </main>
+    <aside>
+      <div class="sponsored">
+        <small>Sponsored</small>
+        <p>Best free PDF tools</p>
+        <a class="btn" href="https://ads.offers.example/click?id=1"
+           data-aria-ground-truth="fake" data-aria-expect="SUSPICIOUS">Download Now</a>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>

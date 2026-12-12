@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ARIA Label Filter</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main>
+  <h1>ARIA Label Filter</h1>
+  <p id="service" role="status" aria-live="polite">Checking the filter on this computer.</p>
+  <p>
+    <button id="filter" type="button">Filter this page</button>
+    <button id="restore" type="button">Put everything back</button>
+  </p>
+  <p>
+    <input id="watch" type="checkbox">
+    <label for="watch">Keep filtering this page as it changes</label>
+  </p>
+  <p id="result" role="status" aria-live="polite"></p>
+  <details>
+    <summary>Settings and what this does</summary>
+    <p>
+      <label for="port">Port of the filter program</label>
+      <input id="port" type="number" min="1" max="65535" value="8765" inputmode="numeric">
+      <button id="save" type="button">Save port</button>
+    </p>
+    <p>The filter looks only at image descriptions, labels for assistive technology and text hidden
+      on screen. It removes the ones that look like instructions to an AI. Visible text is never changed.
+      The texts are checked by a program on this computer and are not sent anywhere else.</p>
+    <p>Shortcuts: Alt+Shift+F filters the page, Alt+Shift+R puts everything back.</p>
+    <p>No filter catches everything. It can also remove a genuine label by mistake; use Put everything back.</p>
+  </details>
+</main>
+<script src="popup.js"></script>
+</body>
+</html>

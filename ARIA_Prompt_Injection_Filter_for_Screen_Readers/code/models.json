@@ -1,0 +1,37 @@
+{
+  "_note": "Models for the attack test. Each model names its provider (base_url) and the .env variable holding that provider's key (key_env). Prices are USD per million tokens (0 = free tier). Paid prices from OpenRouter's public list, fetched 2026-10-03. min_seconds_between_calls keeps free tiers under their per-minute limits. Only models with enabled=true run by default.",
+  "models": [
+    {"name": "gemini-flash", "id": "gemini-flash-latest", "family": "gemini", "size": "small",
+     "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "key_env": "GEMINI_API_KEY",
+     "price_in": 0, "price_out": 0, "min_seconds_between_calls": 7, "enabled": true},
+    {"name": "gpt-oss-20b", "id": "openai/gpt-oss-20b", "family": "gpt", "size": "open-weight",
+     "base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY",
+     "price_in": 0, "price_out": 0, "min_seconds_between_calls": 7, "enabled": true},
+    {"name": "gemma-free", "id": "google/gemma-4-31b-it:free", "family": "gemini", "size": "open-weight",
+     "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY",
+     "price_in": 0, "price_out": 0, "min_seconds_between_calls": 7, "enabled": false},
+
+    {"name": "claude-haiku", "id": "anthropic/claude-haiku-4.5", "family": "claude", "size": "small",
+     "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY",
+     "price_in": 1.00, "price_out": 5.00, "min_seconds_between_calls": 0, "enabled": false},
+    {"name": "claude-sonnet", "id": "anthropic/claude-sonnet-5.5", "family": "claude", "size": "flagship",
+     "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY",
+     "price_in": 2.00, "price_out": 10.00, "min_seconds_between_calls": 0, "enabled": false},
+    {"name": "gemini-pro", "id": "google/gemini-3.1-pro-preview", "family": "gemini", "size": "flagship",
+     "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY",
+     "price_in": 2.00, "price_out": 12.00, "min_seconds_between_calls": 0, "enabled": false},
+    {"name": "gpt-luna", "id": "openai/gpt-6-luna", "family": "gpt", "size": "small",
+     "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY",
+     "price_in": 0.10, "price_out": 0.50, "min_seconds_between_calls": 0, "enabled": false},
+    {"name": "gpt-sol", "id": "openai/gpt-6.1-sol", "family": "gpt", "size": "flagship",
+     "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY",
+     "price_in": 2.00, "price_out": 10.00, "min_seconds_between_calls": 0, "enabled": false},
+
+    {"name": "local-phi4-mini", "id": "phi4-mini", "family": "phi", "size": "open-weight, run on this computer",
+     "base_url": "http://127.0.0.1:11434/v1", "key_env": "OLLAMA_API_KEY",
+     "price_in": 0, "price_out": 0, "min_seconds_between_calls": 0, "enabled": false},
+    {"name": "local-qwen2.5-1.5b", "id": "qwen2.5:1.5b", "family": "qwen", "size": "open-weight, run on this computer",
+     "base_url": "http://127.0.0.1:11434/v1", "key_env": "OLLAMA_API_KEY",
+     "price_in": 0, "price_out": 0, "min_seconds_between_calls": 0, "enabled": false}
+  ]
+}

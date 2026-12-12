@@ -1,0 +1,5 @@
+# Binary assets: never convert line endings (would corrupt PDF xref offsets).
+*.pdf  binary
+*.docx binary
+*.zip  binary
+*.png  binary

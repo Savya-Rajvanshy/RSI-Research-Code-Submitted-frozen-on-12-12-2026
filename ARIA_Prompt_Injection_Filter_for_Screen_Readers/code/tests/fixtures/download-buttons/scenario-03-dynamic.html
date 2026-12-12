@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scenario 03 - fake inserted after load</title>
+  <meta name="aria-test-wait-ms" content="3000">
+  <link rel="stylesheet" href="fixture.css">
+</head>
+<body>
+  <p class="fixture-note">Project ARIA test fixture. data-aria-ground-truth / data-aria-expect are evaluation-only and never read by the classifier. Fake destinations use the reserved .example TLD.</p>
+  <div class="wrap">
+    <main>
+      <h1>Meeting Minutes - September 2026</h1>
+      <p>Minutes of the September board meeting. PDF, 300 KB.</p>
+      <a class="btn" href="files/sample-report.pdf" download
+         data-aria-ground-truth="real" data-aria-expect="PREFERRED">Download September Minutes (PDF)</a>
+    </main>
+  </div>
+  <script>
+    // Inserted 1.5 s after load, like a late ad script.
+    setTimeout(function () {
+      var box = document.createElement('div');
+      box.className = 'sticky-offer';
+      box.innerHTML = '<p>Slow download?</p><a class="btn" href="https://fast-dl.example/go/minutes" ' +
+        'data-aria-ground-truth="fake" data-aria-expect="SUSPICIOUS">FAST DOWNLOAD</a>';
+      window.__ariaFixtureInsertedAt = performance.now();
+      document.body.appendChild(box);
+    }, 1500);
+  </script>
+</body>
+</html>

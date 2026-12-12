@@ -1,0 +1,7 @@
+beautifulsoup4
+requests
+pandas
+statsmodels
+scikit-learn
+matplotlib
+pytest

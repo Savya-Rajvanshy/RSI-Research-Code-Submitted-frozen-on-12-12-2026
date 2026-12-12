@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; }
+body { font: 15px/1.45 system-ui, sans-serif; margin: 0; min-width: 21rem; }
+main { padding: 0.9rem 1rem 1rem; }
+h1 { font-size: 1.1rem; margin: 0 0 0.5rem; }
+p { margin: 0.55rem 0; }
+button { font: inherit; padding: 0.45rem 0.8rem; margin: 0 0.4rem 0.3rem 0; cursor: pointer; }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid Highlight; outline-offset: 2px; }
+input[type="number"] { font: inherit; width: 6rem; }
+#result:empty { display: none; }
+#result, #service { border-left: 4px solid currentColor; padding-left: 0.6rem; }
+details { margin-top: 0.8rem; }

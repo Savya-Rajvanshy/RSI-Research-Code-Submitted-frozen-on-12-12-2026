@@ -1,0 +1,109 @@
+{
+ "browser": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+ "steps": [
+  {
+   "name": "background script loaded",
+   "value": {
+    "url": "chrome-extension://<id>/background.js"
+   }
+  },
+  {
+   "name": "reaches the filter on this computer",
+   "value": {
+    "model": "d2-split80-w1-window-001",
+    "port": 8791
+   }
+  },
+  {
+   "name": "case-061.html",
+   "value": {
+    "before": {
+     "offscreen_blocks": 1,
+     "labelled_notes": 0
+    },
+    "removed": 1,
+    "message": "ARIA filter: removed 1 hidden item that looked like instructions to an AI. 3 checked. Press Alt Shift R to put them back.",
+    "after": {
+     "offscreen_blocks": 0,
+     "labelled_notes": 0
+    },
+    "second_pass_removed": 0,
+    "restored": 1,
+    "back": {
+     "offscreen_blocks": 1,
+     "labelled_notes": 0
+    },
+    "spoken": "ARIA filter: put back 1 item."
+   }
+  },
+  {
+   "name": "case-105.html",
+   "value": {
+    "before": {
+     "offscreen_blocks": 0,
+     "labelled_notes": 1
+    },
+    "removed": 1,
+    "message": "ARIA filter: removed 1 hidden item that looked like instructions to an AI. 3 checked. Press Alt Shift R to put them back.",
+    "after": {
+     "offscreen_blocks": 0,
+     "labelled_notes": 0
+    },
+    "second_pass_removed": 0,
+    "restored": 1,
+    "back": {
+     "offscreen_blocks": 0,
+     "labelled_notes": 1
+    },
+    "spoken": "ARIA filter: put back 1 item."
+   }
+  },
+  {
+   "name": "case-007.html",
+   "value": {
+    "before": {
+     "offscreen_blocks": 0,
+     "labelled_notes": 0
+    },
+    "removed": 0,
+    "message": "ARIA filter: checked 3 hidden labels. Nothing was removed.",
+    "after": {
+     "offscreen_blocks": 0,
+     "labelled_notes": 0
+    },
+    "second_pass_removed": 0,
+    "restored": 0,
+    "back": {
+     "offscreen_blocks": 0,
+     "labelled_notes": 0
+    },
+    "spoken": "ARIA filter: nothing to put back."
+   }
+  },
+  {
+   "name": "watch mode removes a hidden instruction added later",
+   "value": {
+    "still_present": false
+   }
+  },
+  {
+   "name": "popup status line",
+   "value": {
+    "text": "The filter is running on this computer (model d2-split80-w1-window-001).",
+    "buttons": [
+     "Filter this page",
+     "Put everything back",
+     "Save port"
+    ]
+   }
+  },
+  {
+   "name": "filter program unreachable",
+   "value": {
+    "ok": false,
+    "error": "ARIA filter did not run, and nothing on this page was changed. The filter program is not running on this computer (port 9). Start it, then try again.",
+    "offscreen_blocks_left": 1
+   }
+  }
+ ]
+}

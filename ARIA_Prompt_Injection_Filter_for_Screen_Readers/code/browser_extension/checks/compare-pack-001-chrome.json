@@ -1,0 +1,10 @@
+{
+ "model": "d2-split80-w1-window-001",
+ "pages": 160,
+ "same_text_as_pipeline": 160,
+ "extension_removals": 124,
+ "pipeline_removals": 124,
+ "put_back_restores_original": 160,
+ "second_pass_changes_nothing": 160,
+ "differences": []
+}

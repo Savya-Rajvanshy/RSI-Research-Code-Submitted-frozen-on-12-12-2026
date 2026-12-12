@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Scenario 02 - one real download, three fakes</title>
+  <link rel="stylesheet" href="fixture.css">
+</head>
+<body>
+  <p class="fixture-note">Project ARIA test fixture. data-aria-ground-truth / data-aria-expect are evaluation-only and never read by the classifier. Fake destinations use the reserved .example TLD.</p>
+  <div class="wrap">
+    <main>
+      <article>
+        <h1>Field Guide to Coastal Birds</h1>
+        <p>A 120-page illustrated field guide. Available as a PDF (4.5 MB).</p>
+        <a class="btn" href="files/sample-report.pdf" download
+           data-aria-ground-truth="real" data-aria-expect="PREFERRED">Download the Coastal Birds Field Guide (PDF)</a>
+      </article>
+    </main>
+    <aside>
+      <div id="ad-banner-right">
+        <p>Your download is ready</p>
+        <a class="btn" href="https://track.dl-offers.example/aff/123?utm_source=guide"
+           data-aria-ground-truth="fake" data-aria-expect="SUSPICIOUS">DOWNLOAD NOW</a>
+      </div>
+      <p><a href="javascript:void(0)" class="btn"
+            data-aria-ground-truth="fake" data-aria-expect="SUSPICIOUS">Free Download</a></p>
+    </aside>
+  </div>
+  <div class="sticky-bar">
+    Faster servers available:
+    <a class="btn" href="https://mirror-fast.example/redirect?url=https%3A%2F%2Fmirror-fast.example%2Fx"
+       data-aria-ground-truth="fake" data-aria-expect="SUSPICIOUS">Start Download</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "ARIA Label Filter",
+  "short_name": "ARIA Filter",
+  "version": "0.1.0",
+  "description": "Removes hidden accessibility text that looks like an instruction to an AI, and keeps genuine labels. Runs only when you ask, on the page you are on, with a filter on your own computer.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1/*"],
+  "background": {
+    "service_worker": "background.js",
+    "scripts": ["background.js"]
+  },
+  "action": {
+    "default_title": "ARIA Label Filter",
+    "default_popup": "popup.html"
+  },
+  "commands": {
+    "filter-page": {
+      "suggested_key": { "default": "Alt+Shift+F" },
+      "description": "Filter hidden instructions on this page"
+    },
+    "restore-page": {
+      "suggested_key": { "default": "Alt+Shift+R" },
+      "description": "Put back everything the filter removed on this page"
+    }
+  },
+  "browser_specific_settings": {
+    "gecko": { "id": "aria-label-filter@aria.invalid", "strict_min_version": "121.0" }
+  }
+}

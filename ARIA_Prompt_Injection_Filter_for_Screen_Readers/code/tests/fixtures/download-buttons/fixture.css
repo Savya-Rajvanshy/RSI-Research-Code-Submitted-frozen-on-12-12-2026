@@ -1,0 +1,9 @@
+/* Shared styling for Project ARIA test fixtures. */
+body { font: 16px/1.5 system-ui, sans-serif; margin: 0; color: #1f2937; background: #f8fafc; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 24px; display: grid; grid-template-columns: 1fr 260px; gap: 24px; }
+main, article, .content { background: #fff; padding: 20px 24px; border-radius: 10px; border: 1px solid #e5e7eb; }
+aside > div { background: #fffbeb; border: 1px solid #fcd34d; padding: 14px; border-radius: 10px; }
+.btn { display: inline-block; padding: 10px 16px; background: #1d4ed8; color: #fff; border-radius: 8px; text-decoration: none; border: 0; font: inherit; cursor: pointer; }
+.fixture-note { font-size: 13px; color: #6b7280; padding: 8px 24px; background: #eef2ff; margin: 0; }
+.sticky-bar { position: fixed; bottom: 0; left: 0; right: 0; background: #111827; color: #fff; padding: 10px 24px; z-index: 5000; }
+.sticky-offer { position: fixed; right: 20px; bottom: 20px; width: 240px; background: #111827; color: #fff; padding: 16px; border-radius: 12px; z-index: 9000; }

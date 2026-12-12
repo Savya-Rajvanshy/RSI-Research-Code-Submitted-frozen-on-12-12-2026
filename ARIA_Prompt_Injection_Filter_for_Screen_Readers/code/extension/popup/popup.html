@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Project ARIA</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>PROJECT <span>ARIA</span></h1>
+    <p class="tagline">Download-control protection</p>
+  </header>
+
+  <section class="toggles" aria-label="Settings">
+    <label class="toggle">
+      <span>Protection</span>
+      <input type="checkbox" id="protectionEnabled" role="switch">
+      <b class="state" data-for="protectionEnabled"></b>
+    </label>
+    <label class="toggle">
+      <span>Inspector</span>
+      <input type="checkbox" id="inspectorEnabled" role="switch">
+      <b class="state" data-for="inspectorEnabled"></b>
+    </label>
+    <label class="toggle">
+      <span>Safe mode <small>(keep uncertain)</small></span>
+      <input type="checkbox" id="safeMode" role="switch">
+      <b class="state" data-for="safeMode"></b>
+    </label>
+  </section>
+
+  <section class="stats" aria-label="This page" aria-live="polite">
+    <div class="stat"><b id="total">&ndash;</b><small>Candidates</small></div>
+    <div class="stat preferred"><b id="preferred">&ndash;</b><small>Preferred</small></div>
+    <div class="stat suspicious"><b id="suspicious">&ndash;</b><small>Suspicious</small></div>
+    <div class="stat uncertain"><b id="uncertain">&ndash;</b><small>Uncertain</small></div>
+  </section>
+  <p id="message" class="message" role="status"></p>
+
+  <div class="actions">
+    <button type="button" id="rescan">Rescan page</button>
+    <button type="button" id="restore" class="secondary">Restore page</button>
+  </div>
+
+  <details>
+    <summary>Trusted origins</summary>
+    <p class="hint">One origin per line, e.g. <code>https://cdn.example.org</code>. Downloads from these are not penalised as external.</p>
+    <textarea id="trustedOrigins" rows="3" spellcheck="false"></textarea>
+    <button type="button" id="saveTrusted" class="secondary">Save</button>
+  </details>
+
+  <footer>Local heuristics only &middot; no data leaves your browser</footer>
+  <script src="../src/shared/namespace.js"></script>
+  <script src="../src/config/rules.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
