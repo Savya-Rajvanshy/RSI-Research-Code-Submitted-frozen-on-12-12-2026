@@ -1,4 +1,6 @@
-# RSI 2027: Research Code and Papers (Savya Rajvanshy)
+# RSI Research Code Submitted (frozen on 12/12/2026)
+
+Savya Rajvanshy. Research code, tests and papers for RSI 2027.
 
 Code, tests and the latest paper + synopsis for each project.
 
